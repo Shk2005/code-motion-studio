@@ -1,0 +1,24 @@
+{
+  "name": "code-motion-studio",
+  "version": "1.0.0",
+  "description": "Deterministic 60fps HTML-to-MP4 motion studio and AI agent skill for SaaS promos, kinetic explainers, and social reels.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Srinath Nanda Kumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shk2005/code-motion-studio.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "init": "python3 scripts/init_project.py",
+    "validate": "python3 scripts/validate_scene.py",
+    "sheet": "node scripts/storyboard_sheet.mjs",
+    "render": "node scripts/render_video.mjs"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

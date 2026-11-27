@@ -1,0 +1,51 @@
+{
+  "title": "Code Motion Studio",
+  "subtitle": "Deterministic 60fps HTML-to-MP4 video.",
+  "preset": "reels",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "durationSec": 8.0,
+  "theme": "dark",
+  "palette": {
+    "bg": "#0B0F14",
+    "surface": "#121923",
+    "ink": "#F5F2EB",
+    "muted": "#9E9990",
+    "accent": "#37CCE3",
+    "accentGlow": "rgba(55, 204, 227, 0.22)",
+    "border": "rgba(245, 242, 235, 0.14)"
+  },
+  "shots": [
+    {
+      "id": "01",
+      "start": 0.0,
+      "end": 2.4,
+      "kicker": "Problem",
+      "headline": "Video renders break on phones.",
+      "subline": "Real-time captures drop frames and drift out of sync.",
+      "metric": "0 dropped frames",
+      "cameraMove": "Z-push from 0.92 to 1.00 with crisp reveal"
+    },
+    {
+      "id": "02",
+      "start": 2.4,
+      "end": 5.4,
+      "kicker": "Architecture",
+      "headline": "Every frame runs on one clock.",
+      "subline": "renderAt(t) steps HTML, CSS 3D, and SVG deterministically.",
+      "metric": "60 FPS locked",
+      "cameraMove": "3D card plane tilt into glass telemetry module"
+    },
+    {
+      "id": "03",
+      "start": 5.4,
+      "end": 8.0,
+      "kicker": "Delivery",
+      "headline": "Code Motion Studio",
+      "subline": "Deterministic 60fps HTML-to-MP4 video.",
+      "metric": "yuv420p \u00b7 bt709",
+      "cameraMove": "Settle to clean end slate with lockup"
+    }
+  ]
+}
